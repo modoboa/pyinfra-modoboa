@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Exclude versionning deploy.py and inventory.py
+deploy.py
+inventory.py

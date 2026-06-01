@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=60", "setuptools-scm>=8.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyinfra-modoboa"
+version = "0.1"
+dependencies = [
+    "pyinfra",
+]
+
+[tool.setuptools.package-data]
+myModule = ["*"]
